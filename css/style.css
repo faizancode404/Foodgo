@@ -38,7 +38,7 @@
 
  /*Navigation Bar: List Styling */
  #navbar {
-     position: relative;
+     position: absolute;
  }
 
  #navbar ul {
@@ -49,7 +49,7 @@
      content: "";
      background-color: black;
      position: absolute;
-     height: 100%;
+     height: 70%;
      width: 100%;
      top: 0;
      left: 0;
@@ -84,7 +84,7 @@
      display: flex;
      flex-direction: column;
      padding: 3px 200px;
-     height: 400px;
+     height: 900px;
      justify-content: center;
      align-items: center;
  }
@@ -103,6 +103,8 @@
      position: absolute;
      height: 100%;
      width: 100%;
+     top: 0;
+     left: 0;
      z-index: -1;
      opacity: 0.89;
  }
@@ -133,20 +135,205 @@
      background-color: #e65c00;
  }
 
-/* Services section */
-#services{
-    margin: 34px;
-    display: flex;
-}
+ /* Services section */
+ #services {
+     display: flex;
+     justify-content: center;
+     flex-wrap: wrap;
+     gap: 25px;
+     padding: 30px;
+     margin: 0;
+ }
+
+
+ #services .box {
+     flex: 1 1 250px;
+     min-width: 0;
+     padding: 30px;
+     margin: 0;
+     border: 1px solid #e8d5c4;
+     border-radius: 20px;
+     background-color: #fffaf5;
+     box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+     text-align: center;
+     transition: 0.3s ease;
+     box-sizing: border-box;
+ }
+
+ #services .box:hover {
+     transform: translateY(-10px);
+     box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+     border-color: #ff8c42;
+ }
+
+ #services .box img {
+     height: 140px;
+     width: 100%;
+     object-fit: contain;
+     display: block;
+     margin: auto;
+ }
+
+ .services-container h1::after {
+     content: "";
+     display: block;
+     width: 80px;
+     height: 4px;
+     background-color: #ff8c42;
+     margin: 12px auto;
+     border-radius: 10px;
+ }
+
+ #services .box h2 {
+     font-family: 'Playfair Display', serif;
+     font-size: 1.5rem;
+     margin: 12px 0;
+ }
+
+ /* Clients section */
+
+ #client-section h1 {
+     font-family: 'Playfair Display', serif;
+     font-size: 3rem;
+     margin-bottom: 25px;
+     color: #222;
+ }
+
+ #client-section {
+     width: 100%;
+     margin-top: 40px;
+     padding: 40px 0;
+     text-align: center;
+     background: linear-gradient(rgba(255, 255, 255, 0.75),
+             rgba(255, 255, 255, 0.75)), url('../IMG/bg.png') no-repeat center center / cover;
+ }
+
+ #clients {
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     flex-wrap: wrap;
+     gap: 50px;
+ }
+
+ .client-item {
+     padding: 20px;
+     transition: transform 0.3s ease;
+ }
+
+ .client-item:hover {
+     transform: scale(1.15);
+ }
+
+ #clients img {
+     height: 80px;
+     width: auto;
+ }
+
+ footer {
+     background: #222;
+     color: white;
+     padding: 12px 20px;
+     text-align: center;
+     font-size: 16px;
+ }
+
+ /* Contact Section */
+ #contact {
+     position: relative;
+ }
+
+ #contact::before {
+     content: "";
+     background: url('../IMG/contact.png')no-repeat center center/cover;
+     position: absolute;
+     height: 100%;
+     width: 100%;
+     top: 0;
+     left: 0;
+     z-index: -1;
+     opacity: 0.7;
+ }
+
+ #contact {
+     padding: 50px 20px;
+     background: #fff8f2;
+     text-align: center;
+ }
+
+ #contact h1 {
+     font-size: 48px;
+     color: #222;
+     margin-bottom: 25px;
+ }
+
+ #contact-box {
+     max-width: 700px;
+     margin: auto;
+     background: white;
+     padding: 30px;
+     border-radius: 20px;
+     box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+ }
+
+ #contact-box .form-group {
+     margin-bottom: 18px;
+     text-align: left;
+ }
+
+ #contact-box label {
+     display: block;
+     font-size: 18px;
+     margin-bottom: 8px;
+     font-weight: 600;
+     color: #333;
+ }
+
+ #contact-box input,
+ #contact-box textarea {
+     width: 100%;
+     padding: 12px 15px;
+     border: 1px solid #ccc;
+     border-radius: 10px;
+     font-size: 16px;
+     outline: none;
+     box-sizing: border-box;
+ }
+
+ #contact-box input:focus,
+ #contact-box textarea:focus {
+     border-color: #ff7a00;
+ }
+
+ #contact-box .btn {
+     background: #ff7a00;
+     color: white;
+     border: none;
+     padding: 12px 28px;
+     font-size: 18px;
+     border-radius: 30px;
+     cursor: pointer;
+     transition: 0.3s;
+ }
+
+ #contact-box .btn:hover {
+     background: #e56700;
+ }
+
+
  /* Utility Classes */
  .h-primary {
-     font-size: 3.0rem;
+     font-family: 'Playfair Display', serif;
+     font-size: 3.4rem;
      padding: 12px;
  }
+
  .h-secondary {
-     font-size: 2.0rem;
+     font-family: 'Playfair Display', serif;
+     font-size: 2.3rem;
      padding: 12px;
  }
- .center{
-    text-align: center;
+
+ .center {
+     text-align: center;
  }
